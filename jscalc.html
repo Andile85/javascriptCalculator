@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=l, initial-scale=1.0">
+    <title>Javascript Calculator</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+    <script src="calcu.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=FAMILY_NAME:wght@WEIGHT_OR_RANGE&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Edu+VIC+WA+NT+Hand:wght@400..700&family=Merienda:wght@300..900&family=Oooh+Baby&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="container">
+        this is the container for the calculator
+        <div class="d-block-100 mx-auto">
+            <h2>Calculator</h2>
+            <input type="number" id="displayField" disabled>
+        </div>
+        <div class="d-block-100 mx-auto">
+            <button class="btn btn-secondary" value="C" onclick="clearAll()">C</button>
+            <button class="btn btn-secondary" value="square" onclick="square()">^2</button>
+
+            <button class="btn btn-secondary" value="-1" onclick="inverse()">^-1</button>
+
+            <button class="btn btn-secondary" value="backspace" onclick="backspace()"><</button><br>
+
+            <!-- Number buttons -->
+            <button class="btn btn-secondary" value="7" onclick="AppendNumber()">7</button>
+
+            <button class="btn btn-secondary" value="8" onclick="clearAll()">8</button>
+
+            <button class="btn btn-secondary" value="9" onclick="clearAll()">9</button>
+
+            <button class="btn btn-secondary" value="/" onclick="clearAll()">/</button><br>
+
+            <button class="btn btn-secondary" value="4" onclick="clearAll()">4</button>
+
+            <button class="btn btn-secondary" value="5" onclick="clearAll()">5</button>
+
+            <button class="btn btn-secondary" value="6" onclick="clearAll()">6</button>
+
+            <button class="btn btn-secondary" value="-" onclick="appendVal()">-</button><br>
+
+            <button class="btn btn-secondary" value="1" onclick="appendVal()">1</button>
+
+            <button class="btn btn-secondary" value="2" onclick="appendVal()">2</button>
+
+            <button class="btn btn-secondary" value="3" onclick="appendVal()">3</button>
+
+            <button class="btn btn-secondary" value="0" onclick="appendVal()">+</button><br>
+
+            <button class="btn btn-secondary" value="0" onclick="appendVal()">0</button>
+
+            <button class="btn btn-secondary" value="0" onclick="appendVal()">0</button>
+
+            <button class="btn btn-secondary" value="." onclick="appendVal()">.</button>
+
+
+            <button class="btn btn-secondary" value="=" onclick="appendVal()">=</button>
+
+
+
+        </div>
+    </div>
+</body>
+
+</html>

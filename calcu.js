@@ -1,0 +1,1 @@
+const displayVal = document.getElementById("displayField");
